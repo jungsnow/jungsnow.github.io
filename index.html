@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>First Last</title>
+    <meta name="description" content="Personal site of First Last." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="paper">
+      <header class="reveal" style="--delay: 0s">
+        <p class="kicker">personal site</p>
+        <h1>first last</h1>
+        <p class="lead">
+          i build things that feel quiet, clear, and a little unexpected.
+        </p>
+        <nav>
+          <a href="#now">now</a>
+          <a href="#writing">writing</a>
+          <a href="#projects">projects</a>
+          <a href="#notes">notes</a>
+          <a href="#contact">contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section id="now" class="reveal" style="--delay: 0.08s">
+          <h2>now</h2>
+          <p>
+            a short snapshot of what im focused on. replace these bullets with
+            your current priorities.
+          </p>
+          <ul>
+            <li>shipping a personal site with a calm, minimal feel.</li>
+            <li>reading: a book, a longform essay, a paper you love.</li>
+            <li>building: a side project or a craft you are sharpening.</li>
+          </ul>
+        </section>
+
+        <section id="writing" class="reveal" style="--delay: 0.16s">
+          <h2>writing</h2>
+          <ul class="list-rows">
+            <li>
+              <span>2026-02-01</span>
+              <a href="#">why i keep things simple</a>
+            </li>
+            <li>
+              <span>2025-11-14</span>
+              <a href="#">notes on deliberate pace</a>
+            </li>
+            <li>
+              <span>2025-08-02</span>
+              <a href="#">a small manifesto for good software</a>
+            </li>
+          </ul>
+        </section>
+
+        <section id="projects" class="reveal" style="--delay: 0.24s">
+          <h2>projects</h2>
+          <ul class="list-rows">
+            <li>
+              <span>current</span>
+              <a href="#">project name</a> — a one-line description that fits
+              in a breath.
+            </li>
+            <li>
+              <span>2024</span>
+              <a href="#">project name</a> — what it was and why it mattered.
+            </li>
+            <li>
+              <span>2023</span>
+              <a href="#">project name</a> — a link to a repo or demo.
+            </li>
+          </ul>
+        </section>
+
+        <section id="notes" class="reveal" style="--delay: 0.32s">
+          <h2>notes</h2>
+          <p>
+            a few beliefs i keep close. keep it short, a little personal, and
+            practical.
+          </p>
+          <ul>
+            <li>clarity beats cleverness.</li>
+            <li>slow work is still work.</li>
+            <li>small systems scale better than grand plans.</li>
+          </ul>
+        </section>
+
+        <section id="contact" class="reveal" style="--delay: 0.4s">
+          <h2>contact</h2>
+          <p>
+            email works best. if you want a fast hello, i answer short notes
+            first.
+          </p>
+          <div class="links">
+            <button class="link-button" data-copy="hello@example.com">
+              hello@example.com
+            </button>
+            <a class="link-button" href="#">linkedin</a>
+            <a class="link-button" href="#">github</a>
+            <a class="link-button" href="#">resume</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="reveal" style="--delay: 0.48s">
+        <p>made in a quiet afternoon. updated as needed.</p>
+      </footer>
+    </div>
+
+    <div class="constellation" aria-hidden="true">
+      <button class="dot" style="--x: 12%; --y: 18%" data-whisper="hello, wanderer."></button>
+      <button class="dot" style="--x: 82%; --y: 22%" data-whisper="small things compound."></button>
+      <button class="dot" style="--x: 68%; --y: 76%" data-whisper="keep your edges soft."></button>
+      <button class="dot" style="--x: 24%; --y: 72%" data-whisper="less, but better."></button>
+    </div>
+    <div id="whisper" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
